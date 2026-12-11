@@ -2,6 +2,10 @@
 
 [Spore on Gogo’s Ports](https://gogo-fogo.github.io/gogos-ports/?port=spore)
 
+[![Watch Spore’s Cell Stage on New 3DS XL](https://i.ytimg.com/vi/QZuwGS53K_0/maxresdefault.jpg)](https://youtu.be/QZuwGS53K_0)
+
+[Watch the Cell Stage video on YouTube](https://youtu.be/QZuwGS53K_0)
+
 You can pick a planet, start as a herbivore or carnivore, and earn DNA to spend on parts in the Cell Editor. I’m using data from the PC game and building the runtime for 3DS. The editor has the original 12-part palette on the touchscreen.
 
 | Cell Editor | Cell Stage |
