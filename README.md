@@ -12,6 +12,13 @@ Pick a planet, start as a herbivore or carnivore, and spend the DNA you earn on 
 
 I’m finishing the meteor opening and the transition out of the pond before moving on to Creature Stage. I’m also matching the PC game’s feeding and mating cues and the gold tokens used to unlock parts. The goal is to bring over all five stages.
 
+## Design notes
+
+- **Clean-room and data-driven.** No Spore code is used. The engine reads meshes, textures and animations converted from your own PC copy. A parity build fails when a required original asset is missing, so stand-in content can’t slip in.
+- **A fixed memory budget.** The New 3DS gives an app about 124–178 MB. Every linear allocation is tracked, and the texture cache flushes or falls back to VRAM when space runs short.
+- **The lower screen redraws only when needed.** The touchscreen has no depth buffer and throttles its redraws, which leaves GPU time for the stereo top screen.
+- **Built for the stylus.** The Cell Editor lives on the touchscreen, with part placement, mirroring, rotation and scaling, paint and undo. The target for Cell Stage is 60 FPS in stereoscopic 3D.
+
 ## Azahar screenshots
 
 | Cell Editor | Cell Stage |
