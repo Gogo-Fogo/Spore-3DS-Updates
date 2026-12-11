@@ -1,21 +1,17 @@
-# Spore on New Nintendo 3DS
+# Spore on New 3DS
 
 [Spore on Gogo’s Ports](https://gogo-fogo.github.io/gogos-ports/?port=spore)
 
-Cell Stage is playable. You can pick a planet from the galaxy, swim and grow, and edit your cell using the PC game’s 12-part palette. The top screen shows a live preview in the editor, while the touchscreen handles part selection. In the pond, health, DNA, growth, and Call Mate sit on the lower screen.
-
-A C++ engine reads converted data from a retail PC copy of Spore. Cell Stage uses layered sprites with stereoscopic rendering through citro3d. Azahar replays cover galaxy selection, placing parts in the Cell Editor, and swimming in the pond.
+You can pick a planet, start as a herbivore or carnivore, and earn DNA to spend on parts in the Cell Editor. I’m using data from the PC game and building the runtime for 3DS. The editor has the original 12-part palette on the touchscreen.
 
 | Cell Editor | Cell Stage |
 | --- | --- |
-| ![Cell Editor with the live cell preview and the bottom-screen part palette](screenshots/cell-editor.jpg) | ![Cell Stage swimming with the lower-screen health and DNA readouts](screenshots/cell-stage.jpg) |
+| ![The cell preview above the editor’s part palette](screenshots/cell-editor.jpg) | ![Cell Stage with health and DNA on the lower screen](screenshots/cell-stage.jpg) |
 
-*Screenshots captured in Azahar in New 3DS mode.*
+*Screenshots from Azahar.*
 
-## Cell Stage first
+Spore has the most left to do. I want to bring over all five stages, but right now I’m working on getting Cell Stage as close to the PC game as I can. That includes the meteor opening, how eating and mating look and sound, and the little gold tokens you pick up to unlock parts. I want the trip from the pond to dry land in place before I move on to Creature Stage.
 
-Spore has the most work ahead of my four ports. I plan to bring over all five stages. Right now I’m getting Cell Stage as close to the PC game as possible, including the meteor opening and hatch, feeding animations and sounds, part unlocks, the Cell Editor, and the stage ending. Creature Stage comes next.
+Use **Watch → All Activity** to follow development. No public build yet.
 
-Follow the project with **Watch → All Activity**. Public builds are pending.
-
-[Georgi Tsvetanski’s portfolio](https://www.tsvetanski.com/)
+[tsvetanski.com](https://www.tsvetanski.com/)
