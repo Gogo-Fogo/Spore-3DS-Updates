@@ -2,7 +2,10 @@
 
 Cell Stage is playable in my New Nintendo 3DS XL port of Spore. The custom runtime reads data from the PC game. **No public build yet.**
 
-[![Watch Spore’s Cell Stage on New 3DS XL](https://i.ytimg.com/vi/QZuwGS53K_0/maxresdefault.jpg)](https://youtu.be/QZuwGS53K_0)
+https://github.com/user-attachments/assets/dc2c5bd5-c4e4-4c33-9332-b084e1e40f4e
+
+[Watch on YouTube](https://youtu.be/QZuwGS53K_0)
+
 
 ## Cell Stage
 
